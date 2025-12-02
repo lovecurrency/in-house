@@ -1,0 +1,11 @@
+/* Global styles */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Make sure the root takes full height */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
